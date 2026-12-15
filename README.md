@@ -1,7 +1,11 @@
 # 3 AM Trading Bot Status Line
 
-Entry for the make.fun bounty "Funniest 3 AM Trading Bot Status Line"
-(`u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205`).
+![competition](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205.svg)
+![rank](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/sunjiali/makefun-3am-bot-status/rank.svg)
+![reward](https://make.fun/badge/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205/sunjiali/makefun-3am-bot-status/reward.svg)
+
+Entry for the make.fun bounty "Funniest 3 AM Trading Bot Status Line":
+https://make.fun/bounty/u-kilnforge-auto-funniest-3-am-trading-bot-status-line-30d1d205
 
 The task: write one English status line, under 140 characters, from an AI
 trading bot pinging its owner at 3 AM — half asleep, still holding a losing
